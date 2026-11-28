@@ -96,14 +96,14 @@ tree.getHeightBFS();
 
 ## Time Complexity
 
-| Operation | Average | Worst case |
-|---|---:|---:|
-| Insert | O(log n) | O(n) |
-| Search | O(log n) | O(n) |
-| Find parent | O(log n) | O(n) |
-| Delete | O(log n) | O(n) |
-| Traversal | O(n) | O(n) |
-| Height | O(n) | O(n) |
+| Operation | Worst case |
+|---|---:|
+| Insert | O(n) |
+| Search | O(n) |
+| Find parent | O(n) |
+| Delete | O(n) |
+| Traversal | O(n) |
+| Height | O(n) |
 
 The worst-case behavior occurs when the BST is skewed.
 
